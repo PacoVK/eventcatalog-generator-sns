@@ -16,8 +16,8 @@ __metadata:
   linkType: hard
 
 "@aws-sdk/client-sns@npm:^3.726.0":
-  version: 3.1194.0
-  resolution: "@aws-sdk/client-sns@npm:3.1194.0"
+  version: 3.1197.0
+  resolution: "@aws-sdk/client-sns@npm:3.1197.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.982.2"
     "@aws-sdk/credential-provider-node": "npm:^3.973.2"
@@ -27,7 +27,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/2b3f72124f992eead5873b014a77988f6067b2cb666dd6c2c83b34942abffda39d0b96fee270dbbe9266c4ac3e732fb21a240fc528b918c1c63d9297ffa2f592
+  checksum: 10c0/8f7ecf7efaf44548be5dcdb75eabab1ffa779a6467258fbef5043b8cba5ecc8107c3e3a56c8b92d93ec164e1cd5598cabad9c4c42d1a8439b4376fa6570813fd
   languageName: node
   linkType: hard
 
